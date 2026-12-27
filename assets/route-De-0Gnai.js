@@ -1,1 +1,0 @@
-import{a}from"./session-BYKju5uJ.js";import{_ as t,g as n}from"./db-BWW5wOY9.js";import{m as r}from"./inputs-D_axUJvB.js";import{o as i}from"./route-DJL35ODo.js";var e=i({roles:[`super_admin`,`hall_owner`,`hall_admin`,`scanner`,`event_user`],duringSetup:!0,body:n({current:t().max(200),next:r})},({session:t,body:n,actor:r})=>a(t,n.current,n.next,r.ip??``));export{e as POST};

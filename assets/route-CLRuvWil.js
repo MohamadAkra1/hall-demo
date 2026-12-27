@@ -1,0 +1,1 @@
+import{c as e,g as t}from"./db-BWW5wOY9.js";import{u as n}from"./inputs-D_axUJvB.js";import{a,o}from"./route-ClWnpBxK.js";import{r}from"./assets-B5bjoaZQ.js";var i=o({roles:[`super_admin`],params:n,query:t({kind:e([`logo`,`cover`,`photo`])})},async({trx:e,actor:t,params:n,query:o,req:i})=>r(e,n.id,t.userId,o.kind,await a(i,8388608)));export{i as POST};

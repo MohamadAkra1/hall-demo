@@ -1,1 +1,0 @@
-import{g as e,r}from"./session-BYKju5uJ.js";import{o,u as t}from"./inputs-D_axUJvB.js";import{o as i}from"./route-DJL35ODo.js";import{o as a}from"./events-CvkZaGlz.js";var n=i({roles:[`hall_owner`,`hall_admin`],params:t,body:o},async({trx:o,actor:t,session:i,params:n,body:s})=>{if(!r(i,`events.manage`))throw e();await a(o,t,n.id,s)});export{n as PATCH};

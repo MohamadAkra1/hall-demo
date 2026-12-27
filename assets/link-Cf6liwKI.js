@@ -1,1 +1,0 @@
-import{A as e}from"./brand-CZkbQtuD.js";var t=e();function n({href:e,replace:n,scroll:r,prefetch:i,...a}){return t.createElement(`a`,{...a,href:`#${e}`})}try{n.$$client=!0}catch{}export{n as t};

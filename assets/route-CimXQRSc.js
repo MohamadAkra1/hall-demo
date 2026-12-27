@@ -1,1 +1,0 @@
-import{g as e}from"./db-BWW5wOY9.js";import{n,v as t}from"./inputs-D_axUJvB.js";import{o as r}from"./route-DJL35ODo.js";import{a}from"./accounts-Q6PV9CIu.js";var i=r({roles:[`super_admin`],params:e({id:t,userId:t}),body:n},({trx:e,actor:n,params:t,body:r})=>a(e,{...n,orgId:t.id},t.userId,r));export{i as PATCH};

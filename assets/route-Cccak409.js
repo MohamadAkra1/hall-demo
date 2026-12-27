@@ -1,0 +1,1 @@
+import{g as e}from"./session-CEzK5Etf.js";import{h as t}from"./inputs-D_axUJvB.js";import{o as n}from"./route-ClWnpBxK.js";import{a as r}from"./orgs-DtVrqIG9.js";var i=n({roles:[`hall_owner`],body:t},async({trx:t,actor:n,body:i})=>{if(!n.orgId)throw e();await r(t,n,n.orgId,i)});export{i as PATCH};

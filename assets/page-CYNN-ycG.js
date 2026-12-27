@@ -1,0 +1,1 @@
+import{b as e}from"./brand-Ceqj5I1U.js";import{a as t,r}from"./page-CWmvEMx6.js";async function n(){let n=await r();e(n?t(n.role):`/login`)}export{n as default};

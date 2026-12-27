@@ -1,0 +1,1 @@
+import{_ as e,g as t,u as n}from"./db-BWW5wOY9.js";import{o as r}from"./route-ClWnpBxK.js";import{i}from"./designs-Bl94G43w.js";var a=r({roles:[`super_admin`],params:t({id:e().max(40)}),body:t({enabled:n()})},({trx:e,actor:t,params:n,body:r})=>i(e,t,n.id,r.enabled));export{a as PATCH};
