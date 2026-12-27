@@ -1,0 +1,1 @@
+import{f as e}from"./inputs-D_axUJvB.js";import{o as n}from"./route-BWYE9-bK.js";import{t}from"./orgs-B8bgFf6f.js";var r=n({roles:[`super_admin`],body:e},({trx:e,actor:n,body:r})=>t(e,n,r));export{r as POST};

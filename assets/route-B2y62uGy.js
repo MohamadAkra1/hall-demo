@@ -1,0 +1,1 @@
+import{g as e,r}from"./session-DiBwc2zK.js";import{a}from"./inputs-D_axUJvB.js";import{o}from"./route-BWYE9-bK.js";import{t}from"./events-DJZHv43U.js";var n=o({roles:[`hall_owner`,`hall_admin`],body:a},async({trx:a,actor:o,session:n,body:i})=>{if(!r(n,`events.manage`))throw e();return t(a,o,i)});export{n as POST};

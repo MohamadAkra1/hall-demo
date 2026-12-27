@@ -1,1 +1,0 @@
-import{O as e,t,u as n}from"./session-CEzK5Etf.js";import{o as r}from"./route-ClWnpBxK.js";var i=r({roles:[`super_admin`,`hall_owner`,`hall_admin`,`scanner`,`event_user`],duringSetup:!0},async({session:r})=>{await n(r),(await e()).delete(t)});export{i as POST};

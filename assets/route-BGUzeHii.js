@@ -1,0 +1,1 @@
+import{O as e}from"./session-DiBwc2zK.js";import{i,r,t}from"./route-BWYE9-bK.js";async function n(n){try{t(n.headers);let r=n.nextUrl.searchParams.get(`to`)===`en`?`en`:`ar`;return(await e()).set(`locale`,r,{path:`/`,maxAge:31536e3,sameSite:`lax`}),i({locale:r})}catch(e){return r(e,`/api/locale`)}}export{n as POST};

@@ -1,0 +1,1 @@
+import{t}from"./inputs-D_axUJvB.js";import{o as e}from"./route-BWYE9-bK.js";import{n}from"./accounts-Bhwu9OjN.js";var r=e({roles:[`hall_owner`],body:t},({trx:t,actor:e,body:r})=>n(t,e,r));export{r as POST};

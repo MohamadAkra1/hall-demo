@@ -1,0 +1,1 @@
+import{g as e,r}from"./session-DiBwc2zK.js";import{b as n}from"./db-BWW5wOY9.js";import{o}from"./route-BWYE9-bK.js";import{i}from"./plans-BrAowInu.js";var a=o({roles:[`hall_owner`,`hall_admin`],body:n(),maxBody:5e6},async({trx:n,actor:o,session:a,body:t})=>{if(!r(a,`floorplan.manage`))throw e();return i(n,o,o.orgId,t)});export{a as POST};

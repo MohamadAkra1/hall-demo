@@ -1,1 +1,0 @@
-import{S as e,k as t}from"./brand-Ceqj5I1U.js";var n=t();function r({seconds:t}){let r=e();return n.useEffect(()=>{let e=setInterval(()=>{document.visibilityState===`visible`&&r.refresh()},t*1e3);return()=>clearInterval(e)},[r,t]),null}try{r.$$client=!0}catch{}export{r as t};
