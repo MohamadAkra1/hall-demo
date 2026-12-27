@@ -1,0 +1,1 @@
+import{n,u as t}from"./inputs-D_axUJvB.js";import{o as e}from"./route-DJL35ODo.js";import{a as r}from"./accounts-Q6PV9CIu.js";var i=e({roles:[`hall_owner`],params:t,body:n},({trx:n,actor:t,params:e,body:i})=>r(n,t,e.id,i));export{i as PATCH};

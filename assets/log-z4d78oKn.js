@@ -1,0 +1,1 @@
+var e=e=>(...t)=>{e!==`info`&&console[e](...t)},t={error:e(`error`),warn:e(`warn`),info:e(`info`),debug:e(`info`)};export{t};

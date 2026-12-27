@@ -1,0 +1,1 @@
+import{g as e,m as t,p as a}from"./db-BWW5wOY9.js";import{u as r}from"./inputs-D_axUJvB.js";import{o}from"./route-DJL35ODo.js";import{n}from"./plans-VkwMKSP3.js";var i=o({roles:[`hall_owner`],params:r,body:e({capacity:a(),measured:t(!0)})},({trx:e,actor:t,params:a,body:r})=>n(e,t,a.id,r.capacity));export{i as POST};

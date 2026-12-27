@@ -1,0 +1,1 @@
+import{g as e,i}from"./session-BYKju5uJ.js";import{g as t}from"./inputs-D_axUJvB.js";import{o as r}from"./route-DJL35ODo.js";import{n}from"./scan-Ds1MZidz.js";var a=r({roles:[`scanner`,`hall_owner`,`hall_admin`],body:t,limit:120,maxBody:5e3},({trx:t,session:r,body:a})=>{if(!i(r))throw e();return n(t,a.eventId,a.attemptId,a.code)});export{a as POST};

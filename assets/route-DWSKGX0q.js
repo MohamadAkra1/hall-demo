@@ -1,0 +1,1 @@
+import{g as e,r}from"./session-BYKju5uJ.js";import{i}from"./inputs-D_axUJvB.js";import{o}from"./route-DJL35ODo.js";import{i as n}from"./orgs-B3hX3OE7.js";var a=o({roles:[`hall_owner`,`hall_admin`],body:i},async({trx:i,actor:o,session:a,body:t})=>{if(!r(a,`branding.manage`))throw e();await n(i,o,o.orgId,t)});export{a as PATCH};

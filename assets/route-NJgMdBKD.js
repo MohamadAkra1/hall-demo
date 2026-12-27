@@ -1,0 +1,1 @@
+import{t,w as e}from"./db-BWW5wOY9.js";var n=`force-dynamic`;async function r(){try{return await e`select 1`.execute(t()),Response.json({ok:!0})}catch{return Response.json({ok:!1},{status:503})}}export{r as GET,n as dynamic};

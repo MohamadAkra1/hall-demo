@@ -1,0 +1,1 @@
+import{t as e}from"./browser-y2Omq9ix.js";export default e();

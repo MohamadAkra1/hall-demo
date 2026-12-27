@@ -1,0 +1,1 @@
+var e=()=>{throw Error(`not available in a browser`)};export{e as createRequire};
