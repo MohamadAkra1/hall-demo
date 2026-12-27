@@ -1,0 +1,1 @@
+import{v as e}from"./brand-CZkbQtuD.js";import{a as t,r}from"./page-oP-pyVbu.js";async function n(){let n=await r();e(n?t(n.role):`/login`)}export{n as default};

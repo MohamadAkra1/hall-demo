@@ -1,1 +1,0 @@
-import{k as e,y as t}from"./brand-s4ijgIm5.js";var n=e();function r({seconds:e}){let r=t();return n.useEffect(()=>{let t=setInterval(()=>{document.visibilityState===`visible`&&r.refresh()},e*1e3);return()=>clearInterval(t)},[r,e]),null}try{r.$$client=!0}catch{}export{r as t};
